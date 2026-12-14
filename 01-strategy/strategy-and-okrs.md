@@ -22,7 +22,7 @@
 >
 > - **KR1:** Increase the share of site issues, status updates, and RFIs in Meridian that originate from field capture rather than office entry from 6% to 40% in pilot projects.
 > - **KR2:** Halve the median time to resolve field-raised issues on pilot projects, measured against a baseline set in the first month
-> - **KR3:** Reduce gross revenue churn among $5M–$50M accounts renewing this year from 30% to 15%.
+> - **KR3:** Reduce gross revenue churn among $5M–$50M accounts renewing this year from 30% to 10%.
 
 ## 4. AI pressure-test
 

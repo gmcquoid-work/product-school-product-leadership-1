@@ -10,4 +10,4 @@
 
 ## 2. The message
 
-> The Add a Photo markup and annotations tool for field teams is moving forward this quarter to improve collaboration on Meridian and make it easier to enhance photos for information and sharing. Building a subcontractor portal is not on the roadmap this quarter, and that decision isn't changing. I know this leaves you without a firm date for the subcontract portal, and I want to help you move that forward I can commit to scoping the portal properly next quarter and joining your next call with the enterprise sales team to explain the plan.
+The Add a Photo markup and annotations tool for field teams is moving forward this quarter to support renewals and address churn; it will improve collaboration on Meridian and make it easier to enhance photos for information and sharing. Building a subcontractor portal is not on the roadmap this year, and that decision isn't changing. I know this leaves you without a firm plan for the subcontractor portal. I can commit to joining your next call with the enterprise sales team to help explain.

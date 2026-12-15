@@ -4,7 +4,7 @@
 
 ## 1. The hard no
 
-> **Hard no:** We are not building a subcontractor portal with document sharing this quarter.
+> **Hard no:** We are not building a subcontractor portal with document sharing in the next 12 months.
 >
 > **Stakeholder:** The Enterprise sales lead
 

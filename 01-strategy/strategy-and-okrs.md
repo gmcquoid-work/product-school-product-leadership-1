@@ -14,7 +14,7 @@
 
 ## 2. Your one hard no
 
-> **Hard no:** We will not build deeper ERP integrations this year, despite enterprise demand, so our full team stays focused on winning the job site with the limited resources we have.
+> **Hard no:** We will not build deeper ERP integrations for the next 12 months, despite enterprise demand, so our full team stays focused on winning the job site with the limited resources we have.
 
 ## 3. OKR cascade
 

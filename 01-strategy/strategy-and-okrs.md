@@ -14,7 +14,7 @@
 
 ## 2. Your one hard no
 
-> **Hard no:** We won't build deeper ERP integrations in the next 12 months, despite enterprise demand, and no team will pick them up. Foundations also won't build office- or deal-led features (compliance checklists, custom dashboards, a subcontractor portal). That keeps the whole team focused on winning the job site with the limited resources we have.
+> **Hard no:** We won't build deeper ERP integrations in the next 12 months, despite enterprise demand, and no team will pick them up. This year we won't build deeper ERP integrations, despite enterprise demand, and no team will pick them up. Foundations also won't build office- or deal-led features (compliance checklists, custom dashboards, a subcontractor portal). That keeps the whole team focused on winning the job site with the limited resources we have. That keeps the whole team focused on winning the job site with the limited resources we have.
 
 ## 3. OKR cascade
 

@@ -6,15 +6,15 @@
 
 | Question | Your choice |
 |---|---|
-| **Winning aspiration** | The Meridian project management platform is useful for both office and field teams and pulls the full workflow for projects into one easy-to-use product. |
-| **Where to play** | Construction contractors running complex projects, providing administrative power and frontline usefulness |
-| **How to win** | Experience with complex projects being run by 38 of the top 100 us construction firms |
+| **Winning aspiration** | Meridian becomes the first place site teams go when something happens on a complex project. Every issue, RFI and status update starts as a capture on site, and the office works from what the field captured instead of re-keying it. |
+| **Where to play** | Site teams (superintendents and foremen) at construction contractors running complex projects, focused on $5M–$50M accounts where churn is 30%. Office teams benefit from better field data, but this year we aren't building for them directly |
+| **How to win** | Make capturing an issue on site quicker in Meridian than on WhatsApp: a photo, a markup and a four-field log, sent straight into the issue and RFI workflow the office already uses. Competitors built for the office ask the field to fill in forms. With Meridian, the field's capture becomes the form. We can say this credibly because 38 of the top 100 US construction firms already run complex projects on Meridian |
 | **Capabilities required** | Supporting the complex needs of our office as well as frontline teams |
 | **Management systems** | Weekly and monthly usage metrics by cohort to see if adoption for field teams is increasing |
 
 ## 2. Your one hard no
 
-> **Hard no:** We will not build deeper ERP integrations for the next 12 months, despite enterprise demand, so our full team stays focused on winning the job site with the limited resources we have.
+> **Hard no:** We won't build deeper ERP integrations in the next 12 months, despite enterprise demand, and no team will pick them up. Foundations also won't build office- or deal-led features (compliance checklists, custom dashboards, a subcontractor portal). That keeps the whole team focused on winning the job site with the limited resources we have.
 
 ## 3. OKR cascade
 

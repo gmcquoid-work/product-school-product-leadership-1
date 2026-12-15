@@ -14,7 +14,7 @@
 >
 > **Hard no 2:** Build a subcontractor portal with document sharing: Building a subcontractor portal is more focused on enterprise capability, which we have agreed is a hard no for the next 12 months. This is also high effort and does not align with our objective.
 >
-> **Hard no 3:** Add real-time weather data to the scheduling module: The scheduling module is an enterprise feature that we've agreed not to focus on for the next 12 months.
+> **Hard no 3:** Add real-time weather data to the scheduling module: Weather data helps the office plan, but it does nothing to make field capture the starting point for work, so it doesn't move KR1 or KR2.
 
 ## 2. Outcome roadmap
 

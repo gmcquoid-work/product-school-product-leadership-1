@@ -18,8 +18,8 @@
 
 **Per customer:** One Standard customer is worth about $15,620 a year to keep: about $15,000 in annual revenue, plus the $620  we would spend replacing them.
 
-**Volume target:** We need to save 24 customers within 12 months
+**Volume target:** We need to save 30 customers within 12 months
 
 ## 4. The kill criterion
 
-> If the share of pilot-project site issues raised in the mobile app with a marked-up photo has not reached has not reached 20% by 31st March (12 weeks after launch), we stop work on photo markup and move the Field Experience squad and remaining budget to the Procore sync and executive report fixes for at-risk renewals.
+> If the share of pilot-project site issues raised in the mobile app with a marked-up photo has not reached 20% by 31st March (12 weeks after launch), we stop work on photo markup and move the Field Experience squad and remaining budget to the Procore sync and executive report fixes for at-risk renewals.
